@@ -1,0 +1,9 @@
+﻿# DCIT 201 Assignment 1 - Java
+
+- Student: Mordecai Eshun
+- ID: 22445469
+- Structure:
+  - q1-encapsulation
+  - q2-inheritance
+  - q3-polymorphism
+  - q4-abstraction
