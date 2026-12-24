@@ -1,4 +1,4 @@
-﻿// Mordecai Eshun | 22445469 | Question 2
+// Mordecai Eshun | 22445469 | Question 2
 
 public class VehicleTest {
     public static void main(String[] args) {

@@ -1,4 +1,4 @@
-﻿// Mordecai Eshun | 22445469 | Question 4
+// Mordecai Eshun | 22445469 | Question 4
 
 public class CourseTest {
     public static void main(String[] args) {

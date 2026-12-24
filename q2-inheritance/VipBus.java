@@ -1,4 +1,4 @@
-﻿// Mordecai Eshun | 22445469 | Question 2
+// Mordecai Eshun | 22445469 | Question 2
 
 public class VipBus extends IntercityBus {
     private final boolean hasWifi;

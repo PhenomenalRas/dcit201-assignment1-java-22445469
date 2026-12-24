@@ -1,4 +1,4 @@
-﻿// Mordecai Eshun | 22445469 | Question 2
+// Mordecai Eshun | 22445469 | Question 2
 
 public class IntercityBus extends Vehicle {
     private final String company;

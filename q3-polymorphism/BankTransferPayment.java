@@ -1,4 +1,4 @@
-﻿// Mordecai Eshun | 22445469 | Question 3
+// Mordecai Eshun | 22445469 | Question 3
 
 public class BankTransferPayment implements PaymentMethod {
     private final String bankName;

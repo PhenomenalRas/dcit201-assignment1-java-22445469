@@ -1,4 +1,4 @@
-﻿// Mordecai Eshun | 22445469 | Question 2
+// Mordecai Eshun | 22445469 | Question 2
 
 public class Taxi extends Vehicle {
     private final boolean airConditioned;

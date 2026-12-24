@@ -1,4 +1,4 @@
-﻿// Mordecai Eshun | 22445469 | Question 3
+// Mordecai Eshun | 22445469 | Question 3
 
 public class PaymentProcessor {
     public boolean checkout(PaymentMethod method, double amount) {
